@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the plasma-phonebook package.
 #
 # SPDX-FileCopyrightText: 2024 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: plasma-phonebook\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-25 01:28+0000\n"
-"PO-Revision-Date: 2024-03-04 18:20+0200\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -52,7 +53,7 @@ msgstr "Kontakta pievienošana"
 #: src/qml/AddContactPage.qml:45
 #, kde-format
 msgid "Editing contact"
-msgstr "Rediģējiet kontaktu"
+msgstr "Kontakta rediģēšana"
 
 #: src/qml/AddContactPage.qml:55
 #, kde-format
@@ -97,7 +98,7 @@ msgstr "vards@paraugs.org"
 #: src/qml/AddContactPage.qml:260
 #, kde-format
 msgid "Add email address"
-msgstr "Pievienot e-pasta adrese"
+msgstr "Pievienot e-pasta adresi"
 
 #: src/qml/AddContactPage.qml:297 src/qml/AddContactPage.qml:323
 #, kde-format
