@@ -179,7 +179,7 @@
     <p xml:lang="ka">კონვერგენტული კონტაქტების მართვის აპლიკაცია ორივე, სამუშაო მაგიდისა და მობილური მოწყობილობებისათვის.</p>
     <p xml:lang="ko">데스크톱과 모바일 장치에서 모두 사용할 수 있는 연락처 관리 앱입니다.</p>
     <p xml:lang="lt">Konverguojanti adresatų tvarkymo programa, skirta tiek darbalaukio, tiek ir mobiliesiems įrenginiams.</p>
-    <p xml:lang="lv">Konverģenta kontaktu pārvaldības programma datoriem un mobilajām ierīcēm.</p>
+    <p xml:lang="lv">Konverģenta kontaktu pārvaldības lietotne datoriem un mobilajām ierīcēm.</p>
     <p xml:lang="nl">Convergente beheertoepassing voor contactpersonen voor zowel bureaublad- en mobiele apparaten.</p>
     <p xml:lang="nn">Kontakthandsamingsprogram for både PC-ar og mobiltelefonar.</p>
     <p xml:lang="pa">ਡੈਸਕਟਾਪ ਅਤੇ ਮੋਬਾਇਲ ਡਿਵਾਈਸਾਂ ਲਈ ਸੰਪਰਕ ਦੇ ਇੰਤਜ਼ਾਮ ਕਰਨ ਲਈ ਐਪਲੀਕੇਸ਼ਨ ਹੈ।</p>
@@ -575,7 +575,7 @@
           <li xml:lang="ka">აპლიკაციის მიერ სამუშაო მაგიდაზე მდგომარეობის დამახსოვრება</li>
           <li xml:lang="ko">앱에서 바탕 화면 상태 기억하기</li>
           <li xml:lang="lt">Darbalaukio aplinkoje programa prisimins būseną</li>
-          <li xml:lang="lv">Likts lietotnei atcerēties darbvirsmas stāvokli</li>
+          <li xml:lang="lv">Darbvirsmā lietotne tagad atceras savu stāvokli</li>
           <li xml:lang="nl">Laat toepassing de status op het bureaublad herinneren</li>
           <li xml:lang="nn">Appen hugsar no førre tilstand på skrivebordet</li>
           <li xml:lang="pl">Zapamiętaj stan aplikacji na pulpicie</li>
@@ -649,7 +649,7 @@
           <li xml:lang="ka">კონტაქტების ველებისთვის შეყვანის მეთოდის ნაკლული მინიშნებების დამატება</li>
           <li xml:lang="ko">연락처 항목에 빠진 입력 힌트 추가</li>
           <li xml:lang="lt">Pridėti trūkstami įvesties metodo patarimai, skirti adresato įrašams</li>
-          <li xml:lang="lv">Kontaktu ierakstiet pievienotas trūkstošo ievažu norādes</li>
+          <li xml:lang="lv">Kontaktu ierakstiem pievienotas trūkstošās ievades metodes norādes</li>
           <li xml:lang="nl">Voeg ontbrekende invoermethode aanwijzingen voor contactpersoon-items toe</li>
           <li xml:lang="nn">Lagt til hint for manglande skrivemetode for kontaktoppføringar</li>
           <li xml:lang="pl">Dodaj brakujące wskazówki o sposobach wprowadzania dla wpisów kontaktów</li>
